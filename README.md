@@ -1,4 +1,4 @@
-<img src="https://media.licdn.com/dms/image/v2/D4D16AQHjg2CsSL3w6Q/profile-displaybackgroundimage-shrink_350_1400/B4DZh7AIdTGkAY-/0/1754410289540?e=1762992000&v=beta&t=tFUAEJ8WH3AjFUDQ77Nh2Iz8-2JYkw4M_kbBfgk-YHs">
+<img src="https://media.licdn.com/dms/image/v2/D4D16AQHjg2CsSL3w6Q/profile-displaybackgroundimage-shrink_350_1400/B4DZh7AIdTGkAY-/0/1754410289540?e=1798070400&v=beta&t=I-1zsAayRX9ggzIHtIoc722qfxmtpYJlIqs2IO8G_vU">
 
 
 🚀 **Cybersecurity Learner | Systems & Networking Admin | Fullstack Web Developer**  
