@@ -5,12 +5,15 @@
 <a href="README.md"><img src="https://img.shields.io/badge/🇪🇸%20ES-0B1726?style=for-the-badge&logo=github&logoColor=white" alt="🇪🇸 ES"/></a> &nbsp; <a href="README.en.md"><img src="https://img.shields.io/badge/🇬🇧%20EN-0B1726?style=for-the-badge&logo=github&logoColor=white" alt="🇬🇧 EN"/></a> &nbsp; <a href="README.ca.md"><img src="https://img.shields.io/badge/🏴%20CA-0B1726?style=for-the-badge&logo=github&logoColor=white" alt="🏴 CA"/></a>
 
 <br/>
-
-<a href="#perfil"><b>Perfil</b></a> &nbsp;·&nbsp; <a href="#áreas-de-trabajo"><b>Áreas</b></a> &nbsp;·&nbsp; <a href="#tecnologías"><b>Stack</b></a> &nbsp;·&nbsp; <a href="#proyectos-y-laboratorios"><b>Proyectos</b></a> &nbsp;·&nbsp; <a href="#formación"><b>Formación</b></a> &nbsp;·&nbsp; <a href="#contacto"><b>Contacto</b></a>
-
+  <p align="center">
+    <a href="#perfil"><img src="https://img.shields.io/badge/PERFIL-0B1726?style=for-the-badge" alt="Perfil"/></a>
+    <a href="#areas-de-trabajo"><img src="https://img.shields.io/badge/ÁREAS-0B1726?style=for-the-badge" alt="Áreas de trabajo"/></a>
+    <a href="#tecnologias"><img src="https://img.shields.io/badge/TECNOLOGÍAS-0B1726?style=for-the-badge" alt="Tecnologías"/></a>
+    <a href="#proyectos-y-laboratorios"><img src="https://img.shields.io/badge/PROYECTOS-0B1726?style=for-the-badge" alt="Proyectos"/></a>
+    <a href="#formacion"><img src="https://img.shields.io/badge/FORMACIÓN-0B1726?style=for-the-badge" alt="Formación"/></a>
+    <a href="#contacto"><img src="https://img.shields.io/badge/CONTACTO-0B1726?style=for-the-badge" alt="Contacto"/></a>
+  </p>
 </div>
-
----
 
 ## Perfil
 
