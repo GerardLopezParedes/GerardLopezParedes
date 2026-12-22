@@ -14,17 +14,7 @@
     <a href="#Contacte"><img src="https://img.shields.io/badge/CONTACTO-0B1726?style=for-the-badge" alt="Contacte"/></a>
   </p>
 </div>
-<!--
-<p align="center">
-  <a href="#perfil"><img src="https://img.shields.io/badge/PERFIL-0B1726?style=for-the-badge" alt="Perfil"/></a>
-  <a href="#areas-de-trabajo"><img src="https://img.shields.io/badge/ÁREAS-0B1726?style=for-the-badge" alt="Áreas de trabajo"/></a>
-  <a href="#tecnologias"><img src="https://img.shields.io/badge/TECNOLOGÍAS-0B1726?style=for-the-badge" alt="Tecnologías"/></a>
-  <a href="#proyectos-y-laboratorios"><img src="https://img.shields.io/badge/PROYECTOS-0B1726?style=for-the-badge" alt="Proyectos"/></a>
-  <a href="#formacion"><img src="https://img.shields.io/badge/FORMACIÓN-0B1726?style=for-the-badge" alt="Formación"/></a>
-  <a href="#contacto"><img src="https://img.shields.io/badge/CONTACTO-0B1726?style=for-the-badge" alt="Contacto"/></a>
-</p>
-  -->
----
+
 
 ## Perfil
 
