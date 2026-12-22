@@ -1,52 +1,53 @@
-<img src="https://media.licdn.com/dms/image/v2/D4D16AQHjg2CsSL3w6Q/profile-displaybackgroundimage-shrink_350_1400/B4DZh7AIdTGkAY-/0/1754410289540?e=1798070400&v=beta&t=I-1zsAayRX9ggzIHtIoc722qfxmtpYJlIqs2IO8G_vU">
+<div align="center">
 
-**Administración de Sistemas | Ciberseguridad | Operaciones de Seguridad (SOC)**
+# GERARD LÓPEZ
 
-Mi trayectoria combina el desarrollo web, la administración de sistemas y las redes, ámbitos desde los que fui orientando mi perfil hacia la ciberseguridad y las operaciones de seguridad. Me interesa especialmente cómo las herramientas de seguridad recopilan, correlacionan y visualizan información para identificar amenazas y proteger infraestructuras tecnológicas.
+### Systems & Cybersecurity
 
-A través de proyectos prácticos he trabajado en la **implementación de soluciones SIEM, integración de fuentes de eventos y monitorización de infraestructuras**, principalmente con Wazuh y Sophos. También me interesa la parte técnica de la implementación de soluciones, el desarrollo de APIs, la automatización con Python y la visualización de datos.
+[🇪🇸 Español](README.md) · [🇬🇧 English](README.en.md) · [🏴 Català](README.ca.md)
 
-Mi objetivo es desarrollar mi carrera como **analista de seguridad**, con especial interés en entornos SOC, tecnologías SIEM y EDR, detección de amenazas, investigación de alertas y respuesta ante incidentes.
+[Sobre mí](#sobre-mí) · [Tecnologías](#tecnologías) · [Proyectos](#proyectos) · [Formación](#formación) · [Contacto](#contacto)
 
----
-
-### Tecnologías y competencias
-
-- **SIEM y operaciones de seguridad:** Wazuh, monitorización, análisis de logs, reglas de detección, MITRE ATT&CK.
-- **EDR y seguridad de endpoints:** Microsoft Defender XDR, Sophos Central.
-- **Seguridad de redes:** Sophos Firewall, Syslog, Wireshark, TCP/IP, análisis de tráfico.
-- **Sistemas e infraestructura:** Windows Server, Active Directory, Linux, LDAP, VMware, VirtualBox.
-- **Seguridad y cumplimiento:** Hardening, SCA, ISO 27001, controles de seguridad.
-- **Automatización y scripting:** Python, Bash, PowerShell, APIs REST.
-- **Desarrollo y visualización:** JavaScript, Node.js, HTML, CSS, React, OpenSearch Dashboards, Vega.
-- **Otras herramientas:** Git/GitHub, SQL, Excel.
+</div>
 
 ---
 
-### Aprendizaje actual
+## Sobre mí
 
-- Flujos de trabajo SOC: clasificación e investigación de alertas y respuesta ante incidentes.
-- Ingeniería de detección, correlación de eventos y reglas SIEM.
-- Agentes Wazuh, reglas de detección personalizadas y Active Response.
-- Capacidades EDR y análisis de amenazas en endpoints.
-- Detección de amenazas en red mediante Suricata.
-- Automatización de procesos de seguridad y visualización de datos.
+Profesional de Sistemas y Ciberseguridad, orientado a las operaciones de seguridad y la protección de infraestructuras tecnológicas.
+
+Durante mi formación y experiencia en proyectos he participado en la implementación de soluciones SIEM como Wazuh, la integración de fuentes de eventos, la monitorización de infraestructuras y la aplicación de controles de seguridad. También he trabajado con Sophos Firewall, Syslog, Python y APIs para automatizar procesos y facilitar la gestión y visualización de información.
+
+Mi base técnica abarca la administración de entornos Windows y Linux, Active Directory, redes, servicios de infraestructura y virtualización.
+
+## Tecnologías
+
+**Seguridad:** Wazuh SIEM · Sophos Firewall · Syslog · MITRE ATT&CK · ISO 27001
+
+**Sistemas y redes:** Windows Server · Linux · Active Directory · Virtualización · Redes
+
+**Desarrollo y automatización:** Python · APIs · JavaScript · Git
+
+## Proyectos
+
+Consulta mis repositorios para ver laboratorios, integraciones y proyectos prácticos de sistemas y ciberseguridad.
+
+- [Mis repositorios](https://github.com/GerardLopezParedes?tab=repositories)
+
+## Formación
+
+**GS Administración de Sistemas Informáticos en Red (ASIR), especialización en Ciberseguridad**  
+iFP · 2024–2026
+
+## Contacto
+
+- [LinkedIn](https://www.linkedin.com/in/gerard-lopez-paredes/)
+- [GitHub](https://github.com/GerardLopezParedes)
 
 ---
 
-### Proyectos e intereses
+<div align="center">
 
-- **Implementación SIEM:** Despliegue, configuración e integración de Wazuh con distintas fuentes de eventos de seguridad.
-- **Monitorización de seguridad:** Centralización de registros, integración Syslog, alertas y visibilidad de infraestructuras.
-- **EDR y protección de endpoints:** Exploración de capacidades de detección, telemetría y respuesta con Defender XDR y Sophos.
-- **Visualización de datos de seguridad:** Desarrollo de dashboards, informes y representaciones visuales de eventos mediante APIs, OpenSearch y Vega.
-- **Sistemas y redes:** Laboratorios de Windows Server, Active Directory, Linux, servicios de red y hardening de infraestructuras.
-- **Operaciones SOC y detección:** Desarrollo de competencias prácticas en investigación de alertas, casos de uso de detección, MITRE ATT&CK y respuesta ante incidentes.
-- **Automatización:** Desarrollo de scripts en Python e integraciones mediante APIs para mejorar los procesos de seguridad.
+[🇪🇸 ES](README.md) · [🇬🇧 EN](README.en.md) · [🏴 CA](README.ca.md)
 
----
-
-### Conecta conmigo
-
-- [LinkedIn](https://www.linkedin.com/in/gerard-lopez-paredes)
-- [Email](mailto:lopezparedesgerard@gmail.com)
+</div>
