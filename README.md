@@ -1,5 +1,4 @@
 <img src="https://media.licdn.com/dms/image/v2/D4D16AQHjg2CsSL3w6Q/profile-displaybackgroundimage-shrink_350_1400/B4DZh7AIdTGkAY-/0/1754410289540?e=1798070400&v=beta&t=I-1zsAayRX9ggzIHtIoc722qfxmtpYJlIqs2IO8G_vU">
-# Gerard López | Sistemas y Ciberseguridad
 
 **Administración de Sistemas | Ciberseguridad | Operaciones de Seguridad (SOC)**
 
@@ -50,4 +49,4 @@ Mi objetivo es desarrollar mi carrera como **analista de seguridad**, con especi
 ### Conecta conmigo
 
 - [LinkedIn](https://www.linkedin.com/in/gerard-lopez-paredes)
-- Email: lopezparedesgerard@gmail.com
+- [Email](mailto:lopezparedesgerard@gmail.com)
