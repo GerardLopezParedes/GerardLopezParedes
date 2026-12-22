@@ -1,38 +1,80 @@
 <div align="center">
 
-# GERARD LÓPEZ
+<img src="./assets/header.svg" alt="Gerard López — Systems and Cybersecurity" width="100%"/>
 
-### Systems & Cybersecurity
+<a href="README.md"><img src="https://img.shields.io/badge/🇪🇸%20ES-0B1726?style=for-the-badge&logo=github&logoColor=white" alt="🇪🇸 ES"/></a> &nbsp; <a href="README.en.md"><img src="https://img.shields.io/badge/🇬🇧%20EN-0B1726?style=for-the-badge&logo=github&logoColor=white" alt="🇬🇧 EN"/></a> &nbsp; <a href="README.ca.md"><img src="https://img.shields.io/badge/🏴%20CA-0B1726?style=for-the-badge&logo=github&logoColor=white" alt="🏴 CA"/></a>
 
-[🇪🇸 Español](README.md) · [🇬🇧 English](README.en.md) · [🏴 Català](README.ca.md)
+<br/>
 
-[Sobre mí](#sobre-mí) · [Tecnologías](#tecnologías) · [Proyectos](#proyectos) · [Formación](#formación) · [Contacto](#contacto)
+<a href="#perfil"><b>Perfil</b></a> &nbsp;·&nbsp; <a href="#áreas-de-trabajo"><b>Áreas</b></a> &nbsp;·&nbsp; <a href="#tecnologías"><b>Stack</b></a> &nbsp;·&nbsp; <a href="#proyectos-y-laboratorios"><b>Proyectos</b></a> &nbsp;·&nbsp; <a href="#formación"><b>Formación</b></a> &nbsp;·&nbsp; <a href="#contacto"><b>Contacto</b></a>
 
 </div>
 
 ---
 
-## Sobre mí
+## Perfil
+
+<a id="perfil"></a>
 
 Profesional de Sistemas y Ciberseguridad, orientado a las operaciones de seguridad y la protección de infraestructuras tecnológicas.
 
-Durante mi formación y experiencia en proyectos he participado en la implementación de soluciones SIEM como Wazuh, la integración de fuentes de eventos, la monitorización de infraestructuras y la aplicación de controles de seguridad. También he trabajado con Sophos Firewall, Syslog, Python y APIs para automatizar procesos y facilitar la gestión y visualización de información.
+He participado en proyectos de implementación de **Wazuh SIEM**, integración de fuentes de eventos y monitorización de infraestructuras. También he trabajado con **Sophos Firewall, Syslog, Python y APIs** para automatizar procesos y facilitar la gestión y visualización de información.
 
-Mi base técnica abarca la administración de entornos Windows y Linux, Active Directory, redes, servicios de infraestructura y virtualización.
+Mi base técnica incluye administración de entornos **Windows y Linux**, Active Directory, redes, servicios de infraestructura y virtualización.
+
+## Áreas de trabajo
+
+<table>
+<tr>
+<td width="64" align="center"><code>01</code></td>
+<td><b>SIEM e integración de eventos</b><br/><sub>Wazuh · Syslog · fuentes de logs</sub></td>
+</tr>
+<tr>
+<td width="64" align="center"><code>02</code></td>
+<td><b>Monitorización de seguridad</b><br/><sub>Eventos de firewall · análisis y visualización</sub></td>
+</tr>
+<tr>
+<td width="64" align="center"><code>03</code></td>
+<td><b>Sistemas e infraestructura</b><br/><sub>Windows · Linux · Active Directory · redes</sub></td>
+</tr>
+<tr>
+<td width="64" align="center"><code>04</code></td>
+<td><b>Automatización</b><br/><sub>Python · APIs · JavaScript</sub></td>
+</tr>
+</table>
 
 ## Tecnologías
 
-**Seguridad:** Wazuh SIEM · Sophos Firewall · Syslog · MITRE ATT&CK · ISO 27001
+<p>
+  <b>Sistemas y redes</b><br/>
+  <img src="https://skillicons.dev/icons?i=windows,linux,bash,powershell,ubuntu,git" alt="Systems and networking technologies"/>
+</p>
+<p>
+  <b>Seguridad</b><br/>
+  <img src="https://img.shields.io/badge/Wazuh-3B6C9E?style=flat-square&logo=wazuh&logoColor=white" alt="Wazuh"/>
+  <img src="https://img.shields.io/badge/Sophos_Firewall-005A9C?style=flat-square&logo=sophos&logoColor=white" alt="Sophos Firewall"/>
+  <img src="https://img.shields.io/badge/Syslog-334155?style=flat-square" alt="Syslog"/>
+  <img src="https://img.shields.io/badge/MITRE_ATT%26CK-E34F26?style=flat-square" alt="MITRE ATT&CK"/>
+  <img src="https://img.shields.io/badge/ISO_27001-64748B?style=flat-square" alt="ISO 27001"/>
+</p>
+<p>
+  <b>Automatización y desarrollo</b><br/>
+  <img src="https://skillicons.dev/icons?i=python,js,html,css,git,github" alt="Development and automation technologies"/>
+</p>
 
-**Sistemas y redes:** Windows Server · Linux · Active Directory · Virtualización · Redes
+## Proyectos y laboratorios
 
-**Desarrollo y automatización:** Python · APIs · JavaScript · Git
+Estoy documentando laboratorios y proyectos prácticos relacionados con sistemas, monitorización y ciberseguridad. Puedes consultar el estado actual en mis repositorios.
 
-## Proyectos
+<div align="center">
 
-Consulta mis repositorios para ver laboratorios, integraciones y proyectos prácticos de sistemas y ciberseguridad.
+<a href="https://github.com/GerardLopezParedes?tab=repositories">
+  <img src="https://img.shields.io/badge/Explorar%20repositorios-0B1726?style=for-the-badge&logo=github&logoColor=white" alt="Explorar repositorios"/>
+</a>
 
-- [Mis repositorios](https://github.com/GerardLopezParedes?tab=repositories)
+</div>
+
+> Próximamente: documentación de laboratorios, diagramas, procedimientos y resultados reproducibles.
 
 ## Formación
 
@@ -41,13 +83,19 @@ iFP · 2024–2026
 
 ## Contacto
 
-- [LinkedIn](https://www.linkedin.com/in/gerard-lopez-paredes/)
-- [GitHub](https://github.com/GerardLopezParedes)
-
----
+Puedes contactar conmigo o consultar mi trayectoria profesional:
 
 <div align="center">
 
-[🇪🇸 ES](README.md) · [🇬🇧 EN](README.en.md) · [🏴 CA](README.ca.md)
+<a href="https://www.linkedin.com/in/gerard-lopez-paredes/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://github.com/GerardLopezParedes"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+
+<br/><br/>
+
+<sub>Construido con Markdown · mantenido en GitHub</sub>
+
+<br/>
+
+<a href="README.md"><img src="https://img.shields.io/badge/🇪🇸%20ES-0B1726?style=for-the-badge&logo=github&logoColor=white" alt="🇪🇸 ES"/></a> &nbsp; <a href="README.en.md"><img src="https://img.shields.io/badge/🇬🇧%20EN-0B1726?style=for-the-badge&logo=github&logoColor=white" alt="🇬🇧 EN"/></a> &nbsp; <a href="README.ca.md"><img src="https://img.shields.io/badge/🏴%20CA-0B1726?style=for-the-badge&logo=github&logoColor=white" alt="🏴 CA"/></a>
 
 </div>

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+<title id="title">Gerard Lopez — Systems and Cybersecurity</title>
+<desc id="desc">Dark technical banner with a subtle network grid and cybersecurity identity.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#07111f"/>
+    <stop offset="0.55" stop-color="#0b1c31"/>
+    <stop offset="1" stop-color="#102b43"/>
+  </linearGradient>
+  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#22d3ee"/>
+    <stop offset="1" stop-color="#60a5fa"/>
+  </linearGradient>
+  <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+    <path d="M40 0H0V40" fill="none" stroke="#8ab4d8" stroke-opacity=".09" stroke-width="1"/>
+  </pattern>
+  <filter id="glow">
+    <feGaussianBlur stdDeviation="7" result="blur"/>
+    <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+</defs>
+<rect width="1200" height="360" rx="24" fill="url(#bg)"/>
+<rect width="1200" height="360" rx="24" fill="url(#grid)"/>
+<path d="M0 292 C210 250 330 340 520 285 S870 230 1200 285" fill="none" stroke="#38bdf8" stroke-opacity=".13" stroke-width="2"/>
+<path d="M0 315 C240 270 380 355 610 300 S930 255 1200 305" fill="none" stroke="#38bdf8" stroke-opacity=".09" stroke-width="1"/>
+<g fill="none" stroke="#38bdf8" stroke-opacity=".42" stroke-width="1.5">
+  <path d="M850 65 L970 120 L1085 55 L1150 145 L1035 220 L900 185 L970 120"/>
+  <path d="M970 120 L1035 220 L1150 275"/>
+  <path d="M850 65 L900 185 L820 265"/>
+  <path d="M1085 55 L1150 145"/>
+</g>
+<g fill="#22d3ee" filter="url(#glow)">
+  <circle cx="850" cy="65" r="4"/><circle cx="970" cy="120" r="5"/>
+  <circle cx="1085" cy="55" r="4"/><circle cx="1150" cy="145" r="4"/>
+  <circle cx="1035" cy="220" r="5"/><circle cx="900" cy="185" r="4"/>
+  <circle cx="820" cy="265" r="3"/><circle cx="1150" cy="275" r="3"/>
+</g>
+<rect x="70" y="72" width="5" height="175" rx="2.5" fill="url(#accent)"/>
+<text x="105" y="135" fill="#e5f3ff" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="54" font-weight="700" letter-spacing="1">GERARD LÓPEZ</text>
+<text x="108" y="184" fill="#9fc4df" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="24" font-weight="500" letter-spacing="4">SYSTEMS  /  CYBERSECURITY</text>
+<path d="M108 216 H420" stroke="url(#accent)" stroke-width="3" stroke-linecap="round"/>
+<text x="108" y="254" fill="#c4d9e8" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="17">SIEM · SECURITY MONITORING · INFRASTRUCTURE</text>
+<text x="108" y="290" fill="#6f9bb9" font-family="Consolas,monospace" font-size="13">[ WAZUH ]  [ SYSLOG ]  [ PYTHON ]  [ SOPHOS FIREWALL ]</text>
+<text x="1120" y="325" text-anchor="end" fill="#5b86a5" font-family="Consolas,monospace" font-size="12">SECURITY OPERATIONS</text>
+</svg>
