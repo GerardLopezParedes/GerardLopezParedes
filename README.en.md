@@ -74,7 +74,7 @@ Custom scripts and APIs to extract, process and visualize security data.
 <td>
 <br/>
 <img src="https://skillicons.dev/icons?i=windows,linux,ubuntu,bash,powershell" alt="Systems & networking"/><br/>
-<sub>Windows Server · Active Directory/LDAP · VMware · VirtualBox · hardening</sub>
+<sub>Windows Server · Active Directory/LDAP · VMware · VirtualBox · hardening · configuration management</sub>
 <br/><br/>
 </td>
 </tr>
@@ -106,7 +106,7 @@ Custom scripts and APIs to extract, process and visualize security data.
 </td>
 <td>
 <br/>
-TCP/IP · DNS · DHCP · Syslog · Wireshark · segmentation
+TCP/IP · DNS · DHCP · Syslog · Wireshark · traffic and event monitoring and analysis · segmentation
 <br/><br/>
 
 </td>
@@ -120,8 +120,8 @@ TCP/IP · DNS · DHCP · Syslog · Wireshark · segmentation
 </td>
 <td>
 <br/>
-<img src="https://skillicons.dev/icons?i=python,js,html,css,git,github" alt="Automation & development"/><br/>
-<sub>C#/.NET · SQL · JWT · cryptography · OWASP Top 10</sub>
+<img src="https://skillicons.dev/icons?i=python,cs,js,html,css,react,nodejs,express,git,github" alt="Automation & development"/><br/>
+<sub>C#/.NET · SQL · JWT · cryptography · OWASP Top 10 · application security · log analysis · OpenSearch Dashboards · Vega</sub>
 <br/><br/>
 
 </td>
@@ -142,71 +142,53 @@ I am documenting practical labs and projects related to systems, monitoring and 
 
 ## Work experience
 
-<table>
-<tr>
-<td>
+### Internship: Wazuh development and implementation
+
+NuuBB · April 2026 – July 2026
+
+- Integrated Wazuh SIEM with Sophos Firewall and Syslog sources, with alert monitoring and analysis.
+- Built an API and Python scripts to extract and process security data.
+- OpenSearch Dashboards plugins (React, Node.js), Vega visualizations and geolocation maps.
+- Classified events against ISO 27001 controls and reported findings and recommendations.
+
+### IT Technician
+
+Esplai Totikap · September 2021 – August 2024
+
+- Troubleshooting and recovery of a downed website (OVH Cloud hosting).
+- Cut malicious bot traffic by 95%.
+- Google accounts, WordPress and SSL, hardware, inventory, budgets and documentation.
+
 <br/>
-<b>Internship: Wazuh development and implementation</b><br/>
-<sub>NuuBB · April 2026 – July 2026</sub>
-<ul>
-<li>Integrated Wazuh SIEM with Sophos Firewall and Syslog sources, with alert monitoring and analysis.</li>
-<li>Built an API and Python scripts to extract and process security data.</li>
-<li>OpenSearch Dashboards plugins (React, Node.js), Vega visualizations and geolocation maps.</li>
-<li>Classified events against ISO 27001 controls and reported findings and recommendations.</li>
-</ul>
-</td>
-</tr>
-<tr>
-<td>
-<br/>
-<b>IT Technician</b><br/>
-<sub>Esplai Totikap · September 2021 – August 2024</sub>
-<ul>
-<li>Troubleshooting and recovery of a downed website (OVH Cloud hosting).</li>
-<li>Cut malicious bot traffic by 95%.</li>
-<li>Google accounts, WordPress and SSL, hardware, inventory, budgets and documentation.</li>
-</ul>
-</td>
-</tr>
-</table>
 
 ## Education
 
-<table>
-<tr>
-<td>
+### Higher Vocational Diploma in Networked Computer Systems Administration (ASIR), Cybersecurity specialization
+
+iFP · 2024–2026
+
+In the first year I built a technical base in operating systems, hardware, networking, databases, Python and C programming, markup languages and web applications.
+
+I then went deeper into systems administration, network and Internet services, security, high availability, user management, authentication, authorization and LDAP/Active Directory.
+
+The Cybersecurity and Ethical Hacking specialization broadened my knowledge of system, network and service security, threat and vulnerability analysis, access control and infrastructure protection.
+
+### Full Stack Web Developer Bootcamp
+
+Enfoca’t · 2025
+
+- React, Node.js/Express, SQL, Git and agile methodologies.
+
+### Double degree in Telecommunications and Telematics (not completed)
+
+EETAC · 2022–2024
+
+- Systems and network architecture, protocol analysis, C#/.NET and electronics.
+
 <br/>
-<b>Higher Vocational Diploma in Networked Computer Systems Administration (ASIR), Cybersecurity specialization</b><br/>
-<sub>iFP · 2024–2026</sub>
-<p>In the first year I built a technical base in operating systems, hardware, networking, databases, Python and C programming, markup languages and web applications.</p>
-<p>I then went deeper into systems administration, network and Internet services, security, high availability, user management, authentication, authorization and LDAP/Active Directory.</p>
-<p>The Cybersecurity and Ethical Hacking specialization broadened my knowledge of system, network and service security, threat and vulnerability analysis, access control and infrastructure protection.</p>
-</td>
-</tr>
-<tr>
-<td>
-<br/>
-<b>Full Stack Web Developer Bootcamp</b><br/>
-<sub>Enfoca’t · 2025</sub>
-<ul>
-<li>React, Node.js/Express, SQL, Git and agile methodologies.</li>
-</ul>
-</td>
-</tr>
-<tr>
-<td>
-<br/>
-<b>Double degree in Telecommunications and Telematics (not completed)</b><br/>
-<sub>EETAC · 2022–2024</sub>
-<ul>
-<li>Systems and network architecture, protocol analysis, C#/.NET and electronics.</li>
-</ul>
-</td>
-</tr>
-</table>
 
 ## Contact
 
 <p align="center">
-<a href="https://www.linkedin.com/in/gerard-lopez-paredes/"><img src="https://placehold.co/400x60/0A66C2/FFFFFF/svg?text=LinkedIn&font=open-sans" alt="LinkedIn" width="32%"/></a> <a href="https://github.com/GerardLopezParedes"><img src="https://placehold.co/400x60/24292F/FFFFFF/svg?text=GitHub&font=open-sans" alt="GitHub" width="32%"/></a> <a href="mailto:TU_CORREO"><img src="https://placehold.co/400x60/C2410C/FFFFFF/svg?text=Email&font=open-sans" alt="Email" width="32%"/></a>
+<a href="https://www.linkedin.com/in/gerard-lopez-paredes/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" height="42"/></a> &nbsp;&nbsp; <a href="https://github.com/GerardLopezParedes"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" height="42"/></a> &nbsp;&nbsp; <a href="mailto:lopezparedesgerard@gmail.com"><img src="https://img.shields.io/badge/Email-C2410C?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" height="42"/></a>
 </p>

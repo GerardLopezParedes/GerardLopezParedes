@@ -74,7 +74,7 @@ Scripts y APIs propias para extraer, procesar y visualizar datos de seguridad.
 <td>
 <br/>
 <img src="https://skillicons.dev/icons?i=windows,linux,ubuntu,bash,powershell" alt="Sistemas y redes"/><br/>
-<sub>Windows Server · Active Directory/LDAP · VMware · VirtualBox · hardening</sub>
+<sub>Windows Server · Active Directory/LDAP · VMware · VirtualBox · hardening · gestión de configuraciones</sub>
 <br/><br/>
 </td>
 </tr>
@@ -106,7 +106,7 @@ Scripts y APIs propias para extraer, procesar y visualizar datos de seguridad.
 </td>
 <td>
 <br/>
-TCP/IP · DNS · DHCP · Syslog · Wireshark · segmentación
+TCP/IP · DNS · DHCP · Syslog · Wireshark · monitorización y análisis de tráfico y eventos · segmentación
 <br/><br/>
 
 </td>
@@ -120,8 +120,8 @@ TCP/IP · DNS · DHCP · Syslog · Wireshark · segmentación
 </td>
 <td>
 <br/>
-<img src="https://skillicons.dev/icons?i=python,js,html,css,git,github" alt="Automatización y desarrollo"/><br/>
-<sub>C#/.NET · SQL · JWT · criptografía · OWASP Top 10</sub>
+<img src="https://skillicons.dev/icons?i=python,cs,js,html,css,react,nodejs,express,git,github" alt="Automatización y desarrollo"/><br/>
+<sub>C#/.NET · SQL · JWT · criptografía · OWASP Top 10 · seguridad de aplicaciones · análisis de logs · OpenSearch Dashboards · Vega</sub>
 <br/><br/>
 
 </td>
@@ -142,71 +142,53 @@ Estoy documentando laboratorios y proyectos prácticos relacionados con sistemas
 
 ## Experiencia laboral
 
-<table>
-<tr>
-<td>
+### Prácticas: desarrollo e implementación de Wazuh
+
+NuuBB · abril 2026 – julio 2026
+
+- Integración de Wazuh SIEM con Sophos Firewall y fuentes Syslog, con monitorización y análisis de alertas.
+- API propia y scripts en Python para extraer y procesar datos de seguridad.
+- Plugins para OpenSearch Dashboards (React, Node.js), visualizaciones Vega y mapas de geolocalización.
+- Clasificación de eventos según controles ISO 27001 e informes con hallazgos y recomendaciones.
+
+### Técnico IT
+
+Esplai Totikap · septiembre 2021 – agosto 2024
+
+- Resolución de incidencias y recuperación de una web caída (hosting en OVH Cloud).
+- Reducción del 95 % del tráfico malicioso de bots.
+- Cuentas Google, WordPress y SSL, equipos, inventario, presupuestos y documentación.
+
 <br/>
-<b>Prácticas: desarrollo e implementación de Wazuh</b><br/>
-<sub>NuuBB · abril 2026 – julio 2026</sub>
-<ul>
-<li>Integración de Wazuh SIEM con Sophos Firewall y fuentes Syslog, con monitorización y análisis de alertas.</li>
-<li>API propia y scripts en Python para extraer y procesar datos de seguridad.</li>
-<li>Plugins para OpenSearch Dashboards (React, Node.js), visualizaciones Vega y mapas de geolocalización.</li>
-<li>Clasificación de eventos según controles ISO 27001 e informes con hallazgos y recomendaciones.</li>
-</ul>
-</td>
-</tr>
-<tr>
-<td>
-<br/>
-<b>Técnico IT</b><br/>
-<sub>Esplai Totikap · septiembre 2021 – agosto 2024</sub>
-<ul>
-<li>Resolución de incidencias y recuperación de una web caída (hosting en OVH Cloud).</li>
-<li>Reducción del 95 % del tráfico malicioso de bots.</li>
-<li>Cuentas Google, WordPress y SSL, equipos, inventario, presupuestos y documentación.</li>
-</ul>
-</td>
-</tr>
-</table>
 
 ## Formación
 
-<table>
-<tr>
-<td>
+### GS Administración de Sistemas Informáticos en Red (ASIR), especialización en Ciberseguridad
+
+iFP · 2024–2026
+
+El primer año adquirí una base técnica en sistemas operativos, hardware, redes, bases de datos, programación en Python y C, lenguajes de marcas y aplicaciones web.
+
+Después profundicé en administración de sistemas, servicios de red e Internet, seguridad, alta disponibilidad, gestión de usuarios, autenticación, autorización y LDAP/Active Directory.
+
+La especialización en Ciberseguridad y Hacking Ético amplió mis conocimientos en seguridad de sistemas, redes y servicios, análisis de amenazas y vulnerabilidades, control de acceso y protección de infraestructuras.
+
+### Bootcamp Full Stack Web Developer
+
+Enfoca’t · 2025
+
+- React, Node.js/Express, SQL, Git y metodologías ágiles.
+
+### Doble grado en Telecomunicaciones y Telemática (no finalizado)
+
+EETAC · 2022–2024
+
+- Sistemas y arquitectura de redes, análisis de protocolos, C#/.NET y electrónica.
+
 <br/>
-<b>GS Administración de Sistemas Informáticos en Red (ASIR), especialización en Ciberseguridad</b><br/>
-<sub>iFP · 2024–2026</sub>
-<p>El primer año adquirí una base técnica en sistemas operativos, hardware, redes, bases de datos, programación en Python y C, lenguajes de marcas y aplicaciones web.</p>
-<p>Después profundicé en administración de sistemas, servicios de red e Internet, seguridad, alta disponibilidad, gestión de usuarios, autenticación, autorización y LDAP/Active Directory.</p>
-<p>La especialización en Ciberseguridad y Hacking Ético amplió mis conocimientos en seguridad de sistemas, redes y servicios, análisis de amenazas y vulnerabilidades, control de acceso y protección de infraestructuras.</p>
-</td>
-</tr>
-<tr>
-<td>
-<br/>
-<b>Bootcamp Full Stack Web Developer</b><br/>
-<sub>Enfoca’t · 2025</sub>
-<ul>
-<li>React, Node.js/Express, SQL, Git y metodologías ágiles.</li>
-</ul>
-</td>
-</tr>
-<tr>
-<td>
-<br/>
-<b>Doble grado en Telecomunicaciones y Telemática (no finalizado)</b><br/>
-<sub>EETAC · 2022–2024</sub>
-<ul>
-<li>Sistemas y arquitectura de redes, análisis de protocolos, C#/.NET y electrónica.</li>
-</ul>
-</td>
-</tr>
-</table>
 
 ## Contacto
 
 <p align="center">
-<a href="https://www.linkedin.com/in/gerard-lopez-paredes/"><img src="https://placehold.co/400x60/0A66C2/FFFFFF/svg?text=LinkedIn&font=open-sans" alt="LinkedIn" width="32%"/></a> <a href="https://github.com/GerardLopezParedes"><img src="https://placehold.co/400x60/24292F/FFFFFF/svg?text=GitHub&font=open-sans" alt="GitHub" width="32%"/></a> <a href="mailto:TU_CORREO"><img src="https://placehold.co/400x60/C2410C/FFFFFF/svg?text=Correo&font=open-sans" alt="Correo" width="32%"/></a>
+<a href="https://www.linkedin.com/in/gerard-lopez-paredes/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" height="42"/></a> &nbsp;&nbsp; <a href="https://github.com/GerardLopezParedes"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" height="42"/></a> &nbsp;&nbsp; <a href="mailto:lopezparedesgerard@gmail.com"><img src="https://img.shields.io/badge/Correo-C2410C?style=for-the-badge&logo=gmail&logoColor=white" alt="Correo" height="42"/></a>
 </p>
