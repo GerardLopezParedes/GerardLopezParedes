@@ -68,7 +68,7 @@ Scripts i APIs pròpies per extreure, processar i visualitzar dades de seguretat
 <tr>
 <td>
 <br/>
-&nbsp;&nbsp;<b>Sistemes i xarxes</b>&nbsp;&nbsp;
+&nbsp;&nbsp;<b>Sistemes</b>&nbsp;&nbsp;
 <br/><br/>
 </td>
 <td>
