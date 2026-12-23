@@ -68,7 +68,7 @@ Custom scripts and APIs to extract, process and visualize security data.
 <tr>
 <td>
 <br/>
-&nbsp;&nbsp;<b>Systems & networking</b>&nbsp;&nbsp;
+&nbsp;&nbsp;<b>Systems</b>&nbsp;&nbsp;
 <br/><br/>
 </td>
 <td>
