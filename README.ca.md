@@ -32,32 +32,32 @@ La meva base tècnica inclou administració d'entorns **Windows i Linux**, Activ
 <td width="50%" align="center" valign="top">
 <br/>
 <b>SIEM i integració d'esdeveniments</b><br/>
-<sub>Wazuh · Syslog · fonts de logs</sub>
+<sub>Wazuh · Syslog · fonts de logs</sub><br/><br/>
+Centralització de logs i detecció d’esdeveniments des de firewalls, servidors i altres fonts.
 <br/><br/>
-<img src="./assets/spacer.svg" width="600" height="1" alt=""/>
 </td>
 <td width="50%" align="center" valign="top">
 <br/>
 <b>Monitorització de seguretat</b><br/>
-<sub>Esdeveniments de firewall · anàlisi i visualització</sub>
+<sub>Esdeveniments de firewall · anàlisi i visualització</sub><br/><br/>
+Revisió i contextualització d’alertes mitjançant filtres, cerques i registres relacionats.
 <br/><br/>
-<img src="./assets/spacer.svg" width="600" height="1" alt=""/>
 </td>
 </tr>
 <tr>
 <td width="50%" align="center" valign="top">
 <br/>
 <b>Sistemes i infraestructura</b><br/>
-<sub>Windows · Linux · Active Directory · xarxes</sub>
+<sub>Windows · Linux · Active Directory · xarxes</sub><br/><br/>
+Administració de servidors, usuaris, serveis de xarxa i entorns virtualitzats.
 <br/><br/>
-<img src="./assets/spacer.svg" width="600" height="1" alt=""/>
 </td>
 <td width="50%" align="center" valign="top">
 <br/>
 <b>Automatització</b><br/>
-<sub>Python · APIs · JavaScript</sub>
+<sub>Python · APIs · JavaScript</sub><br/><br/>
+Scripts i APIs pròpies per extreure, processar i visualitzar dades de seguretat.
 <br/><br/>
-<img src="./assets/spacer.svg" width="600" height="1" alt=""/>
 </td>
 </tr>
 </table>
@@ -70,14 +70,12 @@ La meva base tècnica inclou administració d'entorns **Windows i Linux**, Activ
 <br/>
 &nbsp;&nbsp;<b>Sistemes i xarxes</b>&nbsp;&nbsp;
 <br/><br/>
-<img src="./assets/spacer.svg" width="280" height="1" alt=""/>
 </td>
 <td>
 <br/>
 <img src="https://skillicons.dev/icons?i=windows,linux,ubuntu,bash,powershell" alt="Sistemes i xarxes"/><br/>
 <sub>Windows Server · Active Directory/LDAP · VMware · VirtualBox · hardening</sub>
 <br/><br/>
-<img src="./assets/spacer.svg" width="920" height="1" alt=""/>
 </td>
 </tr>
 <tr>
@@ -156,7 +154,6 @@ Estic documentant laboratoris i projectes pràctics relacionats amb sistemes, mo
 <li>Plugins per a OpenSearch Dashboards (React, Node.js), visualitzacions Vega i mapes de geolocalització.</li>
 <li>Classificació d’esdeveniments segons controls ISO 27001 i informes amb troballes i recomanacions.</li>
 </ul>
-<img src="./assets/spacer.svg" width="1200" height="1" alt=""/>
 </td>
 </tr>
 <tr>
@@ -181,11 +178,9 @@ Estic documentant laboratoris i projectes pràctics relacionats amb sistemes, mo
 <br/>
 <b>GS Administració de Sistemes Informàtics en Xarxa (ASIX), especialització en Ciberseguretat</b><br/>
 <sub>iFP · 2024–2026</sub>
-<ul>
-<li>Disseny de xarxes, administració Linux i Windows Server i criptografia aplicada.</li>
-<li>Resolució de CTFs (PortSwigger, Bandit, Hack The Box).</li>
-</ul>
-<img src="./assets/spacer.svg" width="1200" height="1" alt=""/>
+<p>El primer any vaig adquirir una base tècnica en sistemes operatius, maquinari, xarxes, bases de dades, programació en Python i C, llenguatges de marques i aplicacions web.</p>
+<p>Després vaig aprofundir en administració de sistemes, serveis de xarxa i Internet, seguretat, alta disponibilitat, gestió d’usuaris, autenticació, autorització i LDAP/Active Directory.</p>
+<p>L’especialització en Ciberseguretat i Hacking Ètic va ampliar els meus coneixements en seguretat de sistemes, xarxes i serveis, anàlisi d’amenaces i vulnerabilitats, control d’accés i protecció d’infraestructures.</p>
 </td>
 </tr>
 <tr>
@@ -213,5 +208,5 @@ Estic documentant laboratoris i projectes pràctics relacionats amb sistemes, mo
 ## Contacte
 
 <p align="center">
-<a href="https://www.linkedin.com/in/gerard-lopez-paredes/"><img src="./assets/btn-linkedin.svg" alt="LinkedIn" width="32%"/></a> <a href="https://github.com/GerardLopezParedes"><img src="./assets/btn-github.svg" alt="GitHub" width="32%"/></a> <a href="mailto:TU_CORREO"><img src="./assets/btn-mail-ca.svg" alt="Correu" width="32%"/></a>
+<a href="https://www.linkedin.com/in/gerard-lopez-paredes/"><img src="https://placehold.co/400x60/0A66C2/FFFFFF/svg?text=LinkedIn&font=open-sans" alt="LinkedIn" width="32%"/></a> <a href="https://github.com/GerardLopezParedes"><img src="https://placehold.co/400x60/24292F/FFFFFF/svg?text=GitHub&font=open-sans" alt="GitHub" width="32%"/></a> <a href="mailto:TU_CORREO"><img src="https://placehold.co/400x60/C2410C/FFFFFF/svg?text=Correu&font=open-sans" alt="Correu" width="32%"/></a>
 </p>
