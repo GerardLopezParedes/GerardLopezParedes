@@ -78,11 +78,13 @@ Estoy documentando laboratorios y proyectos prácticos relacionados con sistemas
 </div>
 
 > Próximamente: documentación de laboratorios, diagramas, procedimientos y resultados reproducibles.
+<br/>
 
 ## Formación
 
 **GS Administración de Sistemas Informáticos en Red (ASIR), especialización en Ciberseguridad**  
 iFP · 2024–2026
+<br/>
 
 ## Contacto
 
@@ -94,8 +96,6 @@ Puedes contactar conmigo o consultar mi trayectoria profesional:
 <a href="https://github.com/GerardLopezParedes"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
 
 <br/><br/>
-
-<sub>Construido con Markdown · mantenido en GitHub</sub>
 
 <br/>
 
