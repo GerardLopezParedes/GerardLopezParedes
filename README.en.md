@@ -12,6 +12,7 @@
 <a href="#projects--labs"><img src="https://img.shields.io/badge/Projects-0B1726?style=for-the-badge" alt="Projects"/></a>
 <a href="#education"><img src="https://img.shields.io/badge/Education-0B1726?style=for-the-badge" alt="Education"/></a>
 <a href="#contact"><img src="https://img.shields.io/badge/Contact-0B1726?style=for-the-badge" alt="Contact"/></a>
+<a href="https://github.com/GerardLopezParedes/PDFenlaces/blob/main/gerard%20l%C3%B3pez%20paredes%20-%20curriculum.pdf"><img src="https://img.shields.io/badge/Resume-C2410C?style=for-the-badge" alt="Resume"/></a>
 
 </div>
 
@@ -60,29 +61,25 @@ My technical background includes **Windows and Linux administration**, Active Di
 
 <table width="100%">
 <tr>
-<th width="33%">Systems & networking</th>
-<th width="33%">Security</th>
-<th width="33%">Automation & development</th>
+<td width="25%"><b>Systems & networking</b></td>
+<td width="75%">
+<img src="https://skillicons.dev/icons?i=windows,linux,ubuntu,bash,powershell" alt="Systems & networking"/>
+</td>
 </tr>
 <tr>
-<td width="33%" align="center" valign="top">
-<br/>
-<img src="https://skillicons.dev/icons?i=windows,linux,ubuntu,bash,powershell&perline=3" alt="Systems & networking"/>
-<br/><br/>
-</td>
-<td width="33%" align="center" valign="top">
-<br/>
-<img src="https://img.shields.io/badge/Wazuh-3B6C9E?style=flat-square&logo=wazuh&logoColor=white" alt="Wazuh"/><br/>
-<img src="https://img.shields.io/badge/Sophos_Firewall-005A9C?style=flat-square&logo=sophos&logoColor=white" alt="Sophos Firewall"/><br/>
-<img src="https://img.shields.io/badge/Syslog-334155?style=flat-square" alt="Syslog"/><br/>
-<img src="https://img.shields.io/badge/MITRE_ATT%26CK-E34F26?style=flat-square" alt="MITRE ATT&CK"/><br/>
+<td width="25%"><b>Security</b></td>
+<td width="75%">
+<img src="https://img.shields.io/badge/Wazuh-3B6C9E?style=flat-square&logo=wazuh&logoColor=white" alt="Wazuh"/>
+<img src="https://img.shields.io/badge/Sophos_Firewall-005A9C?style=flat-square&logo=sophos&logoColor=white" alt="Sophos Firewall"/>
+<img src="https://img.shields.io/badge/Syslog-334155?style=flat-square" alt="Syslog"/>
+<img src="https://img.shields.io/badge/MITRE_ATT%26CK-E34F26?style=flat-square" alt="MITRE ATT&CK"/>
 <img src="https://img.shields.io/badge/ISO_27001-64748B?style=flat-square" alt="ISO 27001"/>
-<br/><br/>
 </td>
-<td width="33%" align="center" valign="top">
-<br/>
-<img src="https://skillicons.dev/icons?i=python,js,html,css,git,github&perline=3" alt="Automation & development"/>
-<br/><br/>
+</tr>
+<tr>
+<td width="25%"><b>Automation & development</b></td>
+<td width="75%">
+<img src="https://skillicons.dev/icons?i=python,js,html,css,git,github" alt="Automation & development"/>
 </td>
 </tr>
 </table>
@@ -99,8 +96,6 @@ I am documenting practical labs and projects related to systems, monitoring and 
 
 </div>
 
-> Coming soon: lab documentation, diagrams, procedures and reproducible results.
-
 ## Education
 
 <table width="100%">
@@ -116,10 +111,6 @@ I am documenting practical labs and projects related to systems, monitoring and 
 
 ## Contact
 
-<table width="100%">
-<tr>
-<td width="33%" align="center"><a href="https://www.linkedin.com/in/gerard-lopez-paredes/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a></td>
-<td width="33%" align="center"><a href="https://github.com/GerardLopezParedes"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a></td>
-<td width="33%" align="center"><a href="mailto:TU_CORREO"><img src="https://img.shields.io/badge/Email-C2410C?style=for-the-badge&logo=maildotru&logoColor=white" alt="Email"/></a></td>
-</tr>
-</table>
+<p align="center">
+<a href="https://www.linkedin.com/in/gerard-lopez-paredes/"><img src="./assets/btn-linkedin.svg" alt="LinkedIn" width="32%"/></a> <a href="https://github.com/GerardLopezParedes"><img src="./assets/btn-github.svg" alt="GitHub" width="32%"/></a> <a href="mailto:TU_CORREO"><img src="./assets/btn-mail-en.svg" alt="Email" width="32%"/></a>
+</p>

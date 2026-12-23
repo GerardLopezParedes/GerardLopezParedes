@@ -12,6 +12,7 @@
 <a href="#projectes-i-laboratoris"><img src="https://img.shields.io/badge/Projectes-0B1726?style=for-the-badge" alt="Projectes"/></a>
 <a href="#formació"><img src="https://img.shields.io/badge/Formaci%C3%B3-0B1726?style=for-the-badge" alt="Formació"/></a>
 <a href="#contacte"><img src="https://img.shields.io/badge/Contacte-0B1726?style=for-the-badge" alt="Contacte"/></a>
+<a href="https://github.com/GerardLopezParedes/PDFenlaces/blob/main/gerard%20l%C3%B3pez%20paredes%20-%20curriculum.pdf"><img src="https://img.shields.io/badge/Curr%C3%ADculum-C2410C?style=for-the-badge" alt="Currículum"/></a>
 
 </div>
 
@@ -60,29 +61,25 @@ La meva base tècnica inclou administració d'entorns **Windows i Linux**, Activ
 
 <table width="100%">
 <tr>
-<th width="33%">Sistemes i xarxes</th>
-<th width="33%">Seguretat</th>
-<th width="33%">Automatització i desenvolupament</th>
+<td width="25%"><b>Sistemes i xarxes</b></td>
+<td width="75%">
+<img src="https://skillicons.dev/icons?i=windows,linux,ubuntu,bash,powershell" alt="Sistemes i xarxes"/>
+</td>
 </tr>
 <tr>
-<td width="33%" align="center" valign="top">
-<br/>
-<img src="https://skillicons.dev/icons?i=windows,linux,ubuntu,bash,powershell&perline=3" alt="Sistemes i xarxes"/>
-<br/><br/>
-</td>
-<td width="33%" align="center" valign="top">
-<br/>
-<img src="https://img.shields.io/badge/Wazuh-3B6C9E?style=flat-square&logo=wazuh&logoColor=white" alt="Wazuh"/><br/>
-<img src="https://img.shields.io/badge/Sophos_Firewall-005A9C?style=flat-square&logo=sophos&logoColor=white" alt="Sophos Firewall"/><br/>
-<img src="https://img.shields.io/badge/Syslog-334155?style=flat-square" alt="Syslog"/><br/>
-<img src="https://img.shields.io/badge/MITRE_ATT%26CK-E34F26?style=flat-square" alt="MITRE ATT&CK"/><br/>
+<td width="25%"><b>Seguretat</b></td>
+<td width="75%">
+<img src="https://img.shields.io/badge/Wazuh-3B6C9E?style=flat-square&logo=wazuh&logoColor=white" alt="Wazuh"/>
+<img src="https://img.shields.io/badge/Sophos_Firewall-005A9C?style=flat-square&logo=sophos&logoColor=white" alt="Sophos Firewall"/>
+<img src="https://img.shields.io/badge/Syslog-334155?style=flat-square" alt="Syslog"/>
+<img src="https://img.shields.io/badge/MITRE_ATT%26CK-E34F26?style=flat-square" alt="MITRE ATT&CK"/>
 <img src="https://img.shields.io/badge/ISO_27001-64748B?style=flat-square" alt="ISO 27001"/>
-<br/><br/>
 </td>
-<td width="33%" align="center" valign="top">
-<br/>
-<img src="https://skillicons.dev/icons?i=python,js,html,css,git,github&perline=3" alt="Automatització i desenvolupament"/>
-<br/><br/>
+</tr>
+<tr>
+<td width="25%"><b>Automatització i desenvolupament</b></td>
+<td width="75%">
+<img src="https://skillicons.dev/icons?i=python,js,html,css,git,github" alt="Automatització i desenvolupament"/>
 </td>
 </tr>
 </table>
@@ -99,8 +96,6 @@ Estic documentant laboratoris i projectes pràctics relacionats amb sistemes, mo
 
 </div>
 
-> Properament: documentació de laboratoris, diagrames, procediments i resultats reproduïbles.
-
 ## Formació
 
 <table width="100%">
@@ -116,10 +111,6 @@ Estic documentant laboratoris i projectes pràctics relacionats amb sistemes, mo
 
 ## Contacte
 
-<table width="100%">
-<tr>
-<td width="33%" align="center"><a href="https://www.linkedin.com/in/gerard-lopez-paredes/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a></td>
-<td width="33%" align="center"><a href="https://github.com/GerardLopezParedes"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a></td>
-<td width="33%" align="center"><a href="mailto:TU_CORREO"><img src="https://img.shields.io/badge/Correu-C2410C?style=for-the-badge&logo=maildotru&logoColor=white" alt="Correu"/></a></td>
-</tr>
-</table>
+<p align="center">
+<a href="https://www.linkedin.com/in/gerard-lopez-paredes/"><img src="./assets/btn-linkedin.svg" alt="LinkedIn" width="32%"/></a> <a href="https://github.com/GerardLopezParedes"><img src="./assets/btn-github.svg" alt="GitHub" width="32%"/></a> <a href="mailto:TU_CORREO"><img src="./assets/btn-mail-ca.svg" alt="Correu" width="32%"/></a>
+</p>
