@@ -10,6 +10,7 @@
 <a href="#àrees-de-treball"><img src="https://img.shields.io/badge/%C3%80rees-0B1726?style=for-the-badge" alt="Àrees"/></a>
 <a href="#tecnologies"><img src="https://img.shields.io/badge/Stack-0B1726?style=for-the-badge" alt="Stack"/></a>
 <a href="#projectes-i-laboratoris"><img src="https://img.shields.io/badge/Projectes-0B1726?style=for-the-badge" alt="Projectes"/></a>
+<a href="#experiència-laboral"><img src="https://img.shields.io/badge/Experi%C3%A8ncia-0B1726?style=for-the-badge" alt="Experiència"/></a>
 <a href="#formació"><img src="https://img.shields.io/badge/Formaci%C3%B3-0B1726?style=for-the-badge" alt="Formació"/></a>
 <a href="#contacte"><img src="https://img.shields.io/badge/Contacte-0B1726?style=for-the-badge" alt="Contacte"/></a>
 <a href="https://github.com/GerardLopezParedes/PDFenlaces/blob/main/gerard%20l%C3%B3pez%20paredes%20-%20curriculum.pdf"><img src="https://img.shields.io/badge/Curr%C3%ADculum-C2410C?style=for-the-badge" alt="Currículum"/></a>
@@ -26,19 +27,21 @@ La meva base tècnica inclou administració d'entorns **Windows i Linux**, Activ
 
 ## Àrees de treball
 
-<table width="100%">
+<table>
 <tr>
 <td width="50%" align="center" valign="top">
 <br/>
 <b>SIEM i integració d'esdeveniments</b><br/>
 <sub>Wazuh · Syslog · fonts de logs</sub>
 <br/><br/>
+<img src="./assets/spacer.svg" width="600" height="1" alt=""/>
 </td>
 <td width="50%" align="center" valign="top">
 <br/>
 <b>Monitorització de seguretat</b><br/>
 <sub>Esdeveniments de firewall · anàlisi i visualització</sub>
 <br/><br/>
+<img src="./assets/spacer.svg" width="600" height="1" alt=""/>
 </td>
 </tr>
 <tr>
@@ -47,39 +50,82 @@ La meva base tècnica inclou administració d'entorns **Windows i Linux**, Activ
 <b>Sistemes i infraestructura</b><br/>
 <sub>Windows · Linux · Active Directory · xarxes</sub>
 <br/><br/>
+<img src="./assets/spacer.svg" width="600" height="1" alt=""/>
 </td>
 <td width="50%" align="center" valign="top">
 <br/>
 <b>Automatització</b><br/>
 <sub>Python · APIs · JavaScript</sub>
 <br/><br/>
+<img src="./assets/spacer.svg" width="600" height="1" alt=""/>
 </td>
 </tr>
 </table>
 
 ## Tecnologies
 
-<table width="100%">
+<table>
 <tr>
-<td width="25%"><b>Sistemes i xarxes</b></td>
-<td width="75%">
-<img src="https://skillicons.dev/icons?i=windows,linux,ubuntu,bash,powershell" alt="Sistemes i xarxes"/>
+<td>
+<br/>
+&nbsp;&nbsp;<b>Sistemes i xarxes</b>&nbsp;&nbsp;
+<br/><br/>
+<img src="./assets/spacer.svg" width="280" height="1" alt=""/>
+</td>
+<td>
+<br/>
+<img src="https://skillicons.dev/icons?i=windows,linux,ubuntu,bash,powershell" alt="Sistemes i xarxes"/><br/>
+<sub>Windows Server · Active Directory/LDAP · VMware · VirtualBox · hardening</sub>
+<br/><br/>
+<img src="./assets/spacer.svg" width="920" height="1" alt=""/>
 </td>
 </tr>
 <tr>
-<td width="25%"><b>Seguretat</b></td>
-<td width="75%">
+<td>
+<br/>
+&nbsp;&nbsp;<b>Seguretat</b>&nbsp;&nbsp;
+<br/><br/>
+
+</td>
+<td>
+<br/>
 <img src="https://img.shields.io/badge/Wazuh-3B6C9E?style=flat-square&logo=wazuh&logoColor=white" alt="Wazuh"/>
 <img src="https://img.shields.io/badge/Sophos_Firewall-005A9C?style=flat-square&logo=sophos&logoColor=white" alt="Sophos Firewall"/>
 <img src="https://img.shields.io/badge/Syslog-334155?style=flat-square" alt="Syslog"/>
 <img src="https://img.shields.io/badge/MITRE_ATT%26CK-E34F26?style=flat-square" alt="MITRE ATT&CK"/>
-<img src="https://img.shields.io/badge/ISO_27001-64748B?style=flat-square" alt="ISO 27001"/>
+<img src="https://img.shields.io/badge/ISO_27001-64748B?style=flat-square" alt="ISO 27001"/><br/>
+<sub>Defender XDR/EDR · SCA · control d’accés</sub>
+<br/><br/>
+
 </td>
 </tr>
 <tr>
-<td width="25%"><b>Automatització i desenvolupament</b></td>
-<td width="75%">
-<img src="https://skillicons.dev/icons?i=python,js,html,css,git,github" alt="Automatització i desenvolupament"/>
+<td>
+<br/>
+&nbsp;&nbsp;<b>Xarxes</b>&nbsp;&nbsp;
+<br/><br/>
+
+</td>
+<td>
+<br/>
+TCP/IP · DNS · DHCP · Syslog · Wireshark · segmentació
+<br/><br/>
+
+</td>
+</tr>
+<tr>
+<td>
+<br/>
+&nbsp;&nbsp;<b>Automatització i desenvolupament</b>&nbsp;&nbsp;
+<br/><br/>
+
+</td>
+<td>
+<br/>
+<img src="https://skillicons.dev/icons?i=python,js,html,css,git,github" alt="Automatització i desenvolupament"/><br/>
+<sub>C#/.NET · SQL · JWT · criptografia · OWASP Top 10</sub>
+<br/><br/>
+
 </td>
 </tr>
 </table>
@@ -96,15 +142,70 @@ Estic documentant laboratoris i projectes pràctics relacionats amb sistemes, mo
 
 </div>
 
+## Experiència laboral
+
+<table>
+<tr>
+<td>
+<br/>
+<b>Pràctiques: desenvolupament i implementació de Wazuh</b><br/>
+<sub>NuuBB · abril 2026 – juliol 2026</sub>
+<ul>
+<li>Integració de Wazuh SIEM amb Sophos Firewall i fonts Syslog, amb monitorització i anàlisi d’alertes.</li>
+<li>API pròpia i scripts en Python per extreure i processar dades de seguretat.</li>
+<li>Plugins per a OpenSearch Dashboards (React, Node.js), visualitzacions Vega i mapes de geolocalització.</li>
+<li>Classificació d’esdeveniments segons controls ISO 27001 i informes amb troballes i recomanacions.</li>
+</ul>
+<img src="./assets/spacer.svg" width="1200" height="1" alt=""/>
+</td>
+</tr>
+<tr>
+<td>
+<br/>
+<b>Tècnic IT</b><br/>
+<sub>Esplai Totikap · setembre 2021 – agost 2024</sub>
+<ul>
+<li>Resolució d’incidències i recuperació d’un web caigut (hosting a OVH Cloud).</li>
+<li>Reducció del 95 % del trànsit maliciós de bots.</li>
+<li>Comptes Google, WordPress i SSL, equips, inventari, pressupostos i documentació.</li>
+</ul>
+</td>
+</tr>
+</table>
+
 ## Formació
 
-<table width="100%">
+<table>
 <tr>
-<td align="center">
+<td>
 <br/>
 <b>GS Administració de Sistemes Informàtics en Xarxa (ASIX), especialització en Ciberseguretat</b><br/>
 <sub>iFP · 2024–2026</sub>
-<br/><br/>
+<ul>
+<li>Disseny de xarxes, administració Linux i Windows Server i criptografia aplicada.</li>
+<li>Resolució de CTFs (PortSwigger, Bandit, Hack The Box).</li>
+</ul>
+<img src="./assets/spacer.svg" width="1200" height="1" alt=""/>
+</td>
+</tr>
+<tr>
+<td>
+<br/>
+<b>Bootcamp Full Stack Web Developer</b><br/>
+<sub>Enfoca’t · 2025</sub>
+<ul>
+<li>React, Node.js/Express, SQL, Git i metodologies àgils.</li>
+</ul>
+</td>
+</tr>
+<tr>
+<td>
+<br/>
+<b>Doble grau en Telecomunicacions i Telemàtica (no finalitzat)</b><br/>
+<sub>EETAC · 2022–2024</sub>
+<ul>
+<li>Sistemes i arquitectura de xarxes, anàlisi de protocols, C#/.NET i electrònica.</li>
+</ul>
 </td>
 </tr>
 </table>

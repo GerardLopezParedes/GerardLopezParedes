@@ -10,6 +10,7 @@
 <a href="#áreas-de-trabajo"><img src="https://img.shields.io/badge/%C3%81reas-0B1726?style=for-the-badge" alt="Áreas"/></a>
 <a href="#tecnologías"><img src="https://img.shields.io/badge/Stack-0B1726?style=for-the-badge" alt="Stack"/></a>
 <a href="#proyectos-y-laboratorios"><img src="https://img.shields.io/badge/Proyectos-0B1726?style=for-the-badge" alt="Proyectos"/></a>
+<a href="#experiencia-laboral"><img src="https://img.shields.io/badge/Experiencia-0B1726?style=for-the-badge" alt="Experiencia"/></a>
 <a href="#formación"><img src="https://img.shields.io/badge/Formaci%C3%B3n-0B1726?style=for-the-badge" alt="Formación"/></a>
 <a href="#contacto"><img src="https://img.shields.io/badge/Contacto-0B1726?style=for-the-badge" alt="Contacto"/></a>
 <a href="https://github.com/GerardLopezParedes/PDFenlaces/blob/main/gerard%20l%C3%B3pez%20paredes%20-%20curriculum.pdf"><img src="https://img.shields.io/badge/Curr%C3%ADculum-C2410C?style=for-the-badge" alt="Currículum"/></a>
@@ -26,19 +27,21 @@ Mi base técnica incluye administración de entornos **Windows y Linux**, Active
 
 ## Áreas de trabajo
 
-<table width="100%">
+<table>
 <tr>
 <td width="50%" align="center" valign="top">
 <br/>
 <b>SIEM e integración de eventos</b><br/>
 <sub>Wazuh · Syslog · fuentes de logs</sub>
 <br/><br/>
+<img src="./assets/spacer.svg" width="600" height="1" alt=""/>
 </td>
 <td width="50%" align="center" valign="top">
 <br/>
 <b>Monitorización de seguridad</b><br/>
 <sub>Eventos de firewall · análisis y visualización</sub>
 <br/><br/>
+<img src="./assets/spacer.svg" width="600" height="1" alt=""/>
 </td>
 </tr>
 <tr>
@@ -47,39 +50,82 @@ Mi base técnica incluye administración de entornos **Windows y Linux**, Active
 <b>Sistemas e infraestructura</b><br/>
 <sub>Windows · Linux · Active Directory · redes</sub>
 <br/><br/>
+<img src="./assets/spacer.svg" width="600" height="1" alt=""/>
 </td>
 <td width="50%" align="center" valign="top">
 <br/>
 <b>Automatización</b><br/>
 <sub>Python · APIs · JavaScript</sub>
 <br/><br/>
+<img src="./assets/spacer.svg" width="600" height="1" alt=""/>
 </td>
 </tr>
 </table>
 
 ## Tecnologías
 
-<table width="100%">
+<table>
 <tr>
-<td width="25%"><b>Sistemas y redes</b></td>
-<td width="75%">
-<img src="https://skillicons.dev/icons?i=windows,linux,ubuntu,bash,powershell" alt="Sistemas y redes"/>
+<td>
+<br/>
+&nbsp;&nbsp;<b>Sistemas y redes</b>&nbsp;&nbsp;
+<br/><br/>
+<img src="./assets/spacer.svg" width="280" height="1" alt=""/>
+</td>
+<td>
+<br/>
+<img src="https://skillicons.dev/icons?i=windows,linux,ubuntu,bash,powershell" alt="Sistemas y redes"/><br/>
+<sub>Windows Server · Active Directory/LDAP · VMware · VirtualBox · hardening</sub>
+<br/><br/>
+<img src="./assets/spacer.svg" width="920" height="1" alt=""/>
 </td>
 </tr>
 <tr>
-<td width="25%"><b>Seguridad</b></td>
-<td width="75%">
+<td>
+<br/>
+&nbsp;&nbsp;<b>Seguridad</b>&nbsp;&nbsp;
+<br/><br/>
+
+</td>
+<td>
+<br/>
 <img src="https://img.shields.io/badge/Wazuh-3B6C9E?style=flat-square&logo=wazuh&logoColor=white" alt="Wazuh"/>
 <img src="https://img.shields.io/badge/Sophos_Firewall-005A9C?style=flat-square&logo=sophos&logoColor=white" alt="Sophos Firewall"/>
 <img src="https://img.shields.io/badge/Syslog-334155?style=flat-square" alt="Syslog"/>
 <img src="https://img.shields.io/badge/MITRE_ATT%26CK-E34F26?style=flat-square" alt="MITRE ATT&CK"/>
-<img src="https://img.shields.io/badge/ISO_27001-64748B?style=flat-square" alt="ISO 27001"/>
+<img src="https://img.shields.io/badge/ISO_27001-64748B?style=flat-square" alt="ISO 27001"/><br/>
+<sub>Defender XDR/EDR · SCA · control de acceso</sub>
+<br/><br/>
+
 </td>
 </tr>
 <tr>
-<td width="25%"><b>Automatización y desarrollo</b></td>
-<td width="75%">
-<img src="https://skillicons.dev/icons?i=python,js,html,css,git,github" alt="Automatización y desarrollo"/>
+<td>
+<br/>
+&nbsp;&nbsp;<b>Redes</b>&nbsp;&nbsp;
+<br/><br/>
+
+</td>
+<td>
+<br/>
+TCP/IP · DNS · DHCP · Syslog · Wireshark · segmentación
+<br/><br/>
+
+</td>
+</tr>
+<tr>
+<td>
+<br/>
+&nbsp;&nbsp;<b>Automatización y desarrollo</b>&nbsp;&nbsp;
+<br/><br/>
+
+</td>
+<td>
+<br/>
+<img src="https://skillicons.dev/icons?i=python,js,html,css,git,github" alt="Automatización y desarrollo"/><br/>
+<sub>C#/.NET · SQL · JWT · criptografía · OWASP Top 10</sub>
+<br/><br/>
+
 </td>
 </tr>
 </table>
@@ -96,15 +142,70 @@ Estoy documentando laboratorios y proyectos prácticos relacionados con sistemas
 
 </div>
 
+## Experiencia laboral
+
+<table>
+<tr>
+<td>
+<br/>
+<b>Prácticas: desarrollo e implementación de Wazuh</b><br/>
+<sub>NuuBB · abril 2026 – julio 2026</sub>
+<ul>
+<li>Integración de Wazuh SIEM con Sophos Firewall y fuentes Syslog, con monitorización y análisis de alertas.</li>
+<li>API propia y scripts en Python para extraer y procesar datos de seguridad.</li>
+<li>Plugins para OpenSearch Dashboards (React, Node.js), visualizaciones Vega y mapas de geolocalización.</li>
+<li>Clasificación de eventos según controles ISO 27001 e informes con hallazgos y recomendaciones.</li>
+</ul>
+<img src="./assets/spacer.svg" width="1200" height="1" alt=""/>
+</td>
+</tr>
+<tr>
+<td>
+<br/>
+<b>Técnico IT</b><br/>
+<sub>Esplai Totikap · septiembre 2021 – agosto 2024</sub>
+<ul>
+<li>Resolución de incidencias y recuperación de una web caída (hosting en OVH Cloud).</li>
+<li>Reducción del 95 % del tráfico malicioso de bots.</li>
+<li>Cuentas Google, WordPress y SSL, equipos, inventario, presupuestos y documentación.</li>
+</ul>
+</td>
+</tr>
+</table>
+
 ## Formación
 
-<table width="100%">
+<table>
 <tr>
-<td align="center">
+<td>
 <br/>
 <b>GS Administración de Sistemas Informáticos en Red (ASIR), especialización en Ciberseguridad</b><br/>
 <sub>iFP · 2024–2026</sub>
-<br/><br/>
+<ul>
+<li>Diseño de redes, administración Linux y Windows Server y criptografía aplicada.</li>
+<li>Resolución de CTFs (PortSwigger, Bandit, Hack The Box).</li>
+</ul>
+<img src="./assets/spacer.svg" width="1200" height="1" alt=""/>
+</td>
+</tr>
+<tr>
+<td>
+<br/>
+<b>Bootcamp Full Stack Web Developer</b><br/>
+<sub>Enfoca’t · 2025</sub>
+<ul>
+<li>React, Node.js/Express, SQL, Git y metodologías ágiles.</li>
+</ul>
+</td>
+</tr>
+<tr>
+<td>
+<br/>
+<b>Doble grado en Telecomunicaciones y Telemática (no finalizado)</b><br/>
+<sub>EETAC · 2022–2024</sub>
+<ul>
+<li>Sistemas y arquitectura de redes, análisis de protocolos, C#/.NET y electrónica.</li>
+</ul>
 </td>
 </tr>
 </table>
